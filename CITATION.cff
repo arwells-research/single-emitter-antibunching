@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Single-Emitter Antibunching (Dual-Frame Theory)"
+type: software
+authors:
+  - family-names: "Wells"
+    given-names: "A. R."
+  - name: "Dual-Frame Research Group"
+license: MIT

@@ -1,0 +1,40 @@
+{
+  "checkpoint": "ALL",
+  "timestamp": "2025-12-30T05:19:28.641359+00:00",
+  "status": "PASS",
+  "steps": [
+    {
+      "name": "C4 (scheduled-event multisignature)",
+      "ok": true,
+      "returncode": 0,
+      "cmd": [
+        "/home/arwells/projects/dft-p-cage-aperture/.venv/bin/python",
+        "scripts/run_checkpoint_C4.py"
+      ],
+      "stdout_tail": "=== toy multisignature demo (AM) ===\nbaseline     g2_near_mean=0.071 mid=0.999 g2_first=0.000 g2_min5=0.000 t50=0.000475 t90=0.000625 carrier=5000.00 (exp 5000.00) +sb=5800.00 (exp 5800.00) -sb=4200.00 (exp 4200.00)\nfast_recover g2_near_mean=0.204 mid=0.991 g2_first=0.000 g2_min5=0.000 t50=0.000225 t90=0.000325 carrier=5000.00 (exp 5000.00) +sb=5800.00 (exp 5800.00) -sb=4200.00 (exp 4200.00)\nbackground   g2_near_mean=0.923 mid=0.992 g2_first=0.916 g2_min5=0.903 t50=0.000025 t90=0.000025 carrier=5000.00 (exp 5000.00) +sb=5800.00 (exp 5800.00) -sb=4200.00 (exp 4200.00)\n\nWrote: results/toy_multisignature_demo_am.json\nPASS C4: Multi-signature harness checkpoint OK.\n  PSD tolerance: \u00b110.00 Hz (df=0.33 Hz, bins_tol=1.25)\n  baseline: g2_first=0.000  mid=0.999  t50=0.000475  t90=0.000625\n  fast_rec:  g2_first=0.000  mid=0.991  t50=0.000225  t90=0.000325\n  background:g2_first=0.916  mid=0.992  t50=0.000025  t90=0.000025\n\n>>> /home/arwells/projects/dft-p-cage-aperture/.venv/bin/python scripts/toy_multisignature_demo_am.py\n\n>>> /home/arwells/projects/dft-p-cage-aperture/.venv/bin/python scripts/checkpoint_C4_multisignature.py\n\nPASS: C4 end-to-end run complete.\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "C4W (psi-winding multisignature)",
+      "ok": true,
+      "returncode": 0,
+      "cmd": [
+        "/home/arwells/projects/dft-p-cage-aperture/.venv/bin/python",
+        "scripts/checkpoint_C4W_psiwinding.py"
+      ],
+      "stdout_tail": "PASS C4W: \u03c8-winding multisignature checkpoint OK.\n  W*: baseline g2_first=0.000 tail=1.102 t50=0.006700\n      fast    g2_first=0.000 tail=0.989 t50=0.003300\n      bg      g2_first=0.812 tail=0.966\n  E:  baseline g2_first=0.000 tail=1.102 t50=0.006700\n      fast    g2_first=0.000 tail=0.989 t50=0.003300\n      bg      g2_first=0.581 tail=0.964\n",
+      "stderr_tail": ""
+    },
+    {
+      "name": "C5 (spectrum: AM + psi-derived)",
+      "ok": true,
+      "returncode": 0,
+      "cmd": [
+        "/home/arwells/projects/dft-p-cage-aperture/.venv/bin/python",
+        "scripts/run_checkpoint_C5.py"
+      ],
+      "stdout_tail": "=== Phase-2 C5: Spectrum checkpoint ===\nC5 checkpoint status: PASS\nReport written to: /home/arwells/projects/phase2/results/c5_checkpoint_report.json\n",
+      "stderr_tail": ""
+    }
+  ]
+}

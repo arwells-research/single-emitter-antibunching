@@ -1,0 +1,498 @@
+{
+  "config": {
+    "n_wind": 1,
+    "size": 128,
+    "noise": 0.001,
+    "seed": 1234,
+    "proxy_mode": "phase_grad",
+    "threshold_frac": 0.35,
+    "min_area": 12,
+    "betas": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "n_contours": 5,
+    "r0": 0.25,
+    "r1": 0.55
+  },
+  "runs": [
+    {
+      "beta": 0.0,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    },
+    {
+      "beta": 0.5,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    },
+    {
+      "beta": 1.0,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    },
+    {
+      "beta": 2.0,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    },
+    {
+      "beta": 3.0,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    },
+    {
+      "beta": 4.0,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    },
+    {
+      "beta": 6.0,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    },
+    {
+      "beta": 8.0,
+      "n_mode": 1,
+      "contours": [
+        {
+          "rf": 0.25,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.325,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.4,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.47500000000000003,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        },
+        {
+          "rf": 0.55,
+          "ok": true,
+          "n_exc": 1,
+          "err": ""
+        }
+      ],
+      "core": {
+        "proxy": "phase_grad",
+        "thr": 0.5077258562553029,
+        "n_components": 1,
+        "proxy_max": 1.4506453035865796,
+        "proxy_mean": 0.027048847417243796,
+        "components": [
+          {
+            "area": 14,
+            "centroid_xy": [
+              63.5,
+              63.714285714285715
+            ],
+            "bbox": [
+              62,
+              65,
+              62,
+              65
+            ],
+            "r_eff": 2.111004122822376
+          }
+        ]
+      }
+    }
+  ]
+}

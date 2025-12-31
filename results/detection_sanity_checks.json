@@ -1,0 +1,8 @@
+{
+  "evA_count": 1,
+  "evA_first": 0.02,
+  "evB_count": 1,
+  "evB_first": 0.0189,
+  "evB_two_pulse_no_deadtime": 1,
+  "evB_two_pulse_deadtime": 1
+}

@@ -1,0 +1,87 @@
+{
+  "params": {
+    "n": 1,
+    "size": 96,
+    "core_sigma": 0.08,
+    "noise": 0.0,
+    "seed": 0,
+    "tol": 0.05,
+    "center_pixel": true,
+    "grid_center": [
+      0.010526315789473717,
+      0.010526315789473717
+    ],
+    "radii": [
+      0.2,
+      0.3,
+      0.35,
+      0.45,
+      0.55
+    ]
+  },
+  "square": [
+    {
+      "radius": 0.2,
+      "winding": 0.9999999999999999,
+      "err": 1.1102230246251565e-16,
+      "ok": true
+    },
+    {
+      "radius": 0.3,
+      "winding": 1.0,
+      "err": 0.0,
+      "ok": true
+    },
+    {
+      "radius": 0.35,
+      "winding": 1.0,
+      "err": 0.0,
+      "ok": true
+    },
+    {
+      "radius": 0.45,
+      "winding": 0.9999999999999997,
+      "err": 3.3306690738754696e-16,
+      "ok": true
+    },
+    {
+      "radius": 0.55,
+      "winding": 1.0000000000000002,
+      "err": 2.220446049250313e-16,
+      "ok": true
+    }
+  ],
+  "circle": [
+    {
+      "radius": 0.2,
+      "winding": 1.0,
+      "err": 0.0,
+      "ok": true
+    },
+    {
+      "radius": 0.3,
+      "winding": 1.0000000000000002,
+      "err": 2.220446049250313e-16,
+      "ok": true
+    },
+    {
+      "radius": 0.35,
+      "winding": 1.0000000000000002,
+      "err": 2.220446049250313e-16,
+      "ok": true
+    },
+    {
+      "radius": 0.45,
+      "winding": 1.0,
+      "err": 0.0,
+      "ok": true
+    },
+    {
+      "radius": 0.55,
+      "winding": 1.0000000000000004,
+      "err": 4.440892098500626e-16,
+      "ok": true
+    }
+  ],
+  "pass": true
+}

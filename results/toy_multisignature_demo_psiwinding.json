@@ -1,0 +1,92 @@
+{
+  "params": {
+    "base": {
+      "size": 64,
+      "dt_s": 0.0001,
+      "t_max_s": 1.0,
+      "core_sigma": 0.08,
+      "noise_sigma": 0.0,
+      "relax_steps": 1,
+      "relax_alpha": 0.1,
+      "contour_radius": 0.35,
+      "center_speed": 1.2,
+      "center_margin": 0.06,
+      "build_rate": 1.5,
+      "unwind_rate": 2.0,
+      "phase_offset_hz": 0.0
+    },
+    "w_thresh": 0.5,
+    "tau_max": 0.05,
+    "nbins": 250,
+    "baseline_speed": 150.0,
+    "fast_speed": 300.0,
+    "bg_frac_spurious": 1.0,
+    "bg_jitter_s": 0.001
+  },
+  "baseline": {
+    "W": {
+      "ok": true,
+      "n_events": 147,
+      "g2_first": 0.0,
+      "mid": 0.8052483908235729,
+      "tail": 1.1022831050228377,
+      "t50": 0.0067,
+      "t90": 0.0067,
+      "tail_start": 0.0201
+    },
+    "E": {
+      "ok": true,
+      "n_events": 147,
+      "g2_first": 0.0,
+      "mid": 0.8052483908235728,
+      "tail": 1.1022831050228374,
+      "t50": 0.0067,
+      "t90": 0.0067,
+      "tail_start": 0.0201
+    }
+  },
+  "fast_recover": {
+    "W": {
+      "ok": true,
+      "n_events": 294,
+      "g2_first": 0.0,
+      "mid": 1.0031251285003524,
+      "tail": 0.9889460547093916,
+      "t50": 0.0033,
+      "t90": 0.0033,
+      "tail_start": 0.009899999999999999
+    },
+    "E": {
+      "ok": true,
+      "n_events": 294,
+      "g2_first": 0.0,
+      "mid": 1.0031251285003522,
+      "tail": 0.9889460547093913,
+      "t50": 0.0033,
+      "t90": 0.0033,
+      "tail_start": 0.009899999999999999
+    }
+  },
+  "background": {
+    "W": {
+      "ok": true,
+      "n_events": 294,
+      "g2_first": 0.8120050855931931,
+      "mid": 0.9405842041380702,
+      "tail": 0.9659095582698477,
+      "t50": 0.0001,
+      "t90": 0.0015,
+      "tail_start": 0.0045000000000000005
+    },
+    "E": {
+      "ok": true,
+      "n_events": 294,
+      "g2_first": 0.5808862885084534,
+      "mid": 0.9658109375200791,
+      "tail": 0.9640341424797433,
+      "t50": 0.0001,
+      "t90": 0.00030000000000000003,
+      "tail_start": 0.0009000000000000001
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "config": {
+    "n_wind": 1,
+    "sizes": [
+      64,
+      96,
+      128
+    ],
+    "noise": 0.001,
+    "n_contours": 4,
+    "contour_radii": [
+      0.25,
+      0.35000000000000003,
+      0.45000000000000007,
+      0.55
+    ],
+    "seed": 1234
+  },
+  "pass_A1": true,
+  "n_total": 12,
+  "n_fail": 0,
+  "failures": [],
+  "results": [
+    {
+      "size": 64,
+      "radius_frac": 0.25,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 64,
+      "radius_frac": 0.35000000000000003,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 64,
+      "radius_frac": 0.45000000000000007,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 64,
+      "radius_frac": 0.55,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 96,
+      "radius_frac": 0.25,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 96,
+      "radius_frac": 0.35000000000000003,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 96,
+      "radius_frac": 0.45000000000000007,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 96,
+      "radius_frac": 0.55,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 128,
+      "radius_frac": 0.25,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 128,
+      "radius_frac": 0.35000000000000003,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 128,
+      "radius_frac": 0.45000000000000007,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    },
+    {
+      "size": 128,
+      "radius_frac": 0.55,
+      "ok": true,
+      "n_exc": 1,
+      "error": ""
+    }
+  ]
+}

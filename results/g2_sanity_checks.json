@@ -1,0 +1,61 @@
+{
+  "config": {
+    "T": 5.0,
+    "rate": 2000.0,
+    "tau_max": 0.01,
+    "nbins": 200,
+    "seed": 1234,
+    "dead_time": 0.0003,
+    "cluster_rate": 80.0,
+    "mean_cluster_size": 8.0,
+    "cluster_jitter": 0.0002
+  },
+  "outputs": {
+    "poisson": {
+      "N": 9974,
+      "rate_hz": 1995.5107938782091,
+      "T_obs_s": 4.99771789287985,
+      "summary": {
+        "tag": "poisson",
+        "near_tau_max": 1e-05,
+        "g2_near0_mean": 0.9667744568713981,
+        "g2_near0_min": 0.9667744568713981,
+        "g2_mid_mean": 0.9943858167492999,
+        "g2_mid_std": 0.03090076526070578,
+        "g2_min": 0.9235610455975262,
+        "g2_max": 1.0893799493228615
+      }
+    },
+    "refractory": {
+      "N": 6315,
+      "dead_time_s": 0.0003,
+      "rate_hz": 1262.9487968930928,
+      "summary": {
+        "tag": "refractory",
+        "near_tau_max": 0.00035999999999999997,
+        "g2_near0_mean": 0.22572631098502316,
+        "g2_near0_min": 0.0,
+        "g2_mid_mean": 0.9997794524044977,
+        "g2_mid_std": 0.03577271018495923,
+        "g2_min": 0.0,
+        "g2_max": 1.5800841768951621
+      }
+    },
+    "clustered": {
+      "N": 2963,
+      "cluster_rate_hz": 80.0,
+      "mean_cluster_size": 8.0,
+      "cluster_jitter_s": 0.0002,
+      "summary": {
+        "tag": "clustered",
+        "near_tau_max": 0.0006000000000000001,
+        "g2_near0_mean": 12.060795191206259,
+        "g2_near0_min": 3.3689582568156196,
+        "g2_mid_mean": 1.0231232289993746,
+        "g2_mid_std": 0.21762198864718163,
+        "g2_min": 0.4635143910383936,
+        "g2_max": 19.998950188949102
+      }
+    }
+  }
+}

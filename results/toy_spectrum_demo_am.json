@@ -1,0 +1,78 @@
+{
+  "cases": [
+    {
+      "tag": "weak_mod",
+      "params": {
+        "omega0_hz": 5000.0,
+        "Omega_mod_hz": 300.0,
+        "mod_depth": 0.6,
+        "gamma0_hz": 2000.0,
+        "gamma_pow": 6.0,
+        "A_reset": 0.05,
+        "tau_recover_s": 0.0003,
+        "tau_hold_s": 0.00015,
+        "dt_s": 1e-06,
+        "t_max_s": 3.0,
+        "seed": 1234,
+        "background_rate_hz": 0.0,
+        "record_dipole": true,
+        "dipole_decim": 10
+      },
+      "n_events_signal": 2676,
+      "n_events_total": 2676,
+      "psd_peaks": {
+        "df_hz": 0.33333444444087834,
+        "window_hz": 10.0,
+        "carrier": {
+          "f_hz": 4999.999999995,
+          "psd": 3277822598.51973
+        },
+        "sideband_plus": {
+          "f_hz": 5299.9999999946995,
+          "psd": 296372704.28095275
+        },
+        "sideband_minus": {
+          "f_hz": 4699.9999999953,
+          "psd": 295877614.97929305
+        }
+      }
+    },
+    {
+      "tag": "strong_mod",
+      "params": {
+        "omega0_hz": 5000.0,
+        "Omega_mod_hz": 1200.0,
+        "mod_depth": 0.6,
+        "gamma0_hz": 2000.0,
+        "gamma_pow": 6.0,
+        "A_reset": 0.05,
+        "tau_recover_s": 0.0003,
+        "tau_hold_s": 0.00015,
+        "dt_s": 1e-06,
+        "t_max_s": 3.0,
+        "seed": 1234,
+        "background_rate_hz": 0.0,
+        "record_dipole": true,
+        "dipole_decim": 10
+      },
+      "n_events_signal": 2676,
+      "n_events_total": 2676,
+      "psd_peaks": {
+        "df_hz": 0.33333444444087834,
+        "window_hz": 10.0,
+        "carrier": {
+          "f_hz": 4999.999999995,
+          "psd": 3277197242.4859996
+        },
+        "sideband_plus": {
+          "f_hz": 6199.999999993799,
+          "psd": 294793239.7122366
+        },
+        "sideband_minus": {
+          "f_hz": 3799.9999999961997,
+          "psd": 294809727.927447
+        }
+      }
+    }
+  ]
+}

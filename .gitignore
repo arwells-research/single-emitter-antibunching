@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Results
+# Default: ignore everything...
+results/**/*
+# ...but allow stable artifacts (root + subdirs)
+!results/**/*.json
+!results/**/*.csv
+!results/.keep
+
+# Debug artifacts (never commit)
+results/bakeoff/psiwinding_debug.json
+
+# Phase-2 sandbox: never commit generated outputs
+phase2/results/**/*
+!phase2/results/.keep
